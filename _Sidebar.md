@@ -1,4 +1,4 @@
 - [首页](https://github.com/YaoZeyuan/zhihuhelp_with_node/wiki)
 - [目录测试](https://github.com/YaoZeyuan/zhihuhelp_with_node/wiki/%E7%9B%AE%E5%BD%95%E6%B5%8B%E8%AF%95)
-  - [知乎助手](https://github.com/YaoZeyuan/zhihuhelp_with_node/wiki/%E7%9F%A5%E4%B9%8E%E5%8A%A9%E6%89%8B)
   - [项目思路](https://github.com/YaoZeyuan/zhihuhelp_with_node/wiki/%E9%A1%B9%E7%9B%AE%E6%80%9D%E8%B7%AF)
+  - [知乎助手](https://github.com/YaoZeyuan/zhihuhelp_with_node/wiki/%E7%9F%A5%E4%B9%8E%E5%8A%A9%E6%89%8B)
